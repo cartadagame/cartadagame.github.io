@@ -1,5 +1,5 @@
-# Cartada
+# FishGroup
 
-Página pública da política de privacidade do jogo Cartada: https://cartadagame.github.io/privacidade/
+Páginas públicas dos jogos da FishGroup, uma pasta para cada jogo.
 
-Contato: cartada.suporte@gmail.com
+- **Cartada** · Política de privacidade: https://fishgroupapps.github.io/cartada/privacidade/ · Contato: cartada.suporte@gmail.com
